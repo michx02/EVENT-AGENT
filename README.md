@@ -1,4 +1,4 @@
-# 🗓️ Event Agent — DB-Grounded AI Event Discovery
+# 🗓️ Event Agent — DB-Grounded AI Event Discovery using Web Scraping
 
 ## ▶️ How to Run
 
